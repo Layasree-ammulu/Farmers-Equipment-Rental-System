@@ -1,0 +1,20 @@
+<nav style="display:flex; justify-content:space-between; align-items:center; padding:10px; background:#333; color:white;">
+
+  <!-- Logo -->
+  <h2 data-lang="title">My Website</h2>
+
+  <!-- Menu -->
+  <div>
+    <a href="/" style="color:white; margin:10px;" data-lang="home">Home</a>
+    <a href="/login" style="color:white; margin:10px;" data-lang="login">Login</a>
+    <a href="/register" style="color:white; margin:10px;" data-lang="register">Register</a>
+  </div>
+
+  <!-- Language Buttons -->
+  <div>
+    <button onclick="changeLanguage('en')">EN</button>
+    <button onclick="changeLanguage('te')">TE</button>
+    <button onclick="changeLanguage('hi')">HI</button>
+  </div>
+
+</nav> 
