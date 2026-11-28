@@ -42,8 +42,6 @@ The application uses MySQL to store and manage user details, equipment informati
 
 ## 5. System Architecture
 
-<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/40a69482-e9be-4601-a6bd-88cd2626563d" />
-
 The Farmers Booking System follows a three-layer web application architecture.
 
 ### 5.1 Presentation Layer
@@ -80,26 +78,7 @@ Database name:
 
 ### System Architecture Diagram
 
-```mermaid
-flowchart TD
-    A["Users"] --> B["Admin"]
-    A --> C["Equipment Owner"]
-    A --> D["Customer"]
-
-    B --> E["Presentation Layer"]
-    C --> E
-    D --> E
-
-    E["HTML, CSS, JavaScript, Bootstrap"]
-    E --> F["Flask Application - app.py"]
-    F --> G["Database Functions - database.py"]
-    G --> H[("MySQL Database - farmarbook")]
-
-    H --> G
-    G --> F
-    F --> E
-    E --> A
-```
+<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/40a69482-e9be-4601-a6bd-88cd2626563d" />
 
 ## 6. System Workflow
 
